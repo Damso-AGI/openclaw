@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  openclaw:
+    image: ghcr.io/openclaw/openclaw:latest
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - OPENCLAW_GATEWAY_TOKEN=ТpkxïjcLYIYе75bl3RRnZоIQfQIYdFvC
+      - ANTHROPIC_API_KEY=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
+    volumes:
+      - openclaw_/app/data
+
+volumes:
+  openclaw_
